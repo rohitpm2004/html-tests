@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Student Registration</title>
+</head>
+<body>
+
+    <h1>Student Registration</h1>
+    <p>Fill in your details to create a student account.</p>
+
+    <hr>
+
+    <form>
+
+        <!-- Full Name -->
+        <label for="fullname">Full name *</label><br><br>
+
+        <input 
+            type="text" 
+            id="fullname" 
+            placeholder="enter your full name"
+        >
+
+        <br><br>
+
+        <!-- Email -->
+        <label for="email">Email address *</label><br><br>
+
+        <input 
+            type="email" 
+            id="email" 
+            placeholder="jane@example.com"
+        >
+
+        <br><br>
+
+        <!-- Password -->
+        <label for="password">Password *</label><br><br>
+
+        <input 
+            type="password" 
+            id="password" 
+            placeholder="At least 8 characters"
+        >
+
+        <br><br>
+
+        <hr>
+
+        <!-- Gender -->
+        <h3>Gender *</h3>
+
+        <input type="radio" id="male" name="gender">
+        <label for="male">Male</label>
+
+        &nbsp;&nbsp;
+
+        <input type="radio" id="female" name="gender">
+        <label for="female">Female</label>
+
+        &nbsp;&nbsp;
+
+        <input type="radio" id="nonbinary" name="gender">
+        <label for="nonbinary">Non-binary</label>
+
+        &nbsp;&nbsp;
+
+        <input type="radio" id="prefer" name="gender">
+        <label for="prefer">Prefer not to say</label>
+
+        <br><br>
+
+        <hr>
+
+        <!-- Skills -->
+        <h3>Skills (select all that apply)</h3>
+
+        <input type="checkbox" id="html">
+        <label for="html">HTML & CSS</label>
+
+        &nbsp;&nbsp;
+
+        <input type="checkbox" id="js">
+        <label for="js">JavaScript</label>
+
+        &nbsp;&nbsp;
+
+        <input type="checkbox" id="python">
+        <label for="python">Python</label>
+
+        &nbsp;&nbsp;
+
+        <input type="checkbox" id="react">
+        <label for="react">React</label>
+
+        &nbsp;&nbsp;
+
+        <input type="checkbox" id="sql">
+        <label for="sql">SQL</label>
+
+        <br><br>
+
+        <input type="checkbox" id="ui">
+        <label for="ui">UI Design</label>
+
+        <br><br><br>
+
+        <!-- Submit Button -->
+        <button type="submit">
+            Create Account
+        </button>
+
+    </form>
+
+</body>
+</html>
